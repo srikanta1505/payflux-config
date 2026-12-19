@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/razorpay-merchant-db
+
+jwt:
+  secret-key: 843uibdskjcb8960JigCxJzqeaiJFheMEfuGctxnCeo2hHXB6xyEPxr0-efjbs
