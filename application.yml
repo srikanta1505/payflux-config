@@ -111,7 +111,7 @@ app:
       poll-batch-size: 100
 
 vault:
-  master-key: ${VAULT_MASTER_KEY:}
+  master-key: ${VAULT_MASTER_KEY:NqcfbJG1zkOfBsNF/wPmlLA7aaOvh9RCHTYYgY/9A2Q=}
 
 jwt:
   secret-key: ${JWT_SECRET_KEY:}
